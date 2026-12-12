@@ -212,7 +212,7 @@ We maintain a **[TERMINOLOGY.md](./docs/editorial/TERMINOLOGY.md)** to ensure co
 We maintain a **five-document editorial system** that governs every article from research to publication:
 
 - **[EDITORIAL.md](./docs/editorial/EDITORIAL.md)** — Writing methodology & quality standard (v4). Covers narrative structure, tone, citation format, anti-AI-slop rules
-- **[REWRITE-PIPELINE.md](./docs/editorial/REWRITE-PIPELINE.md)** — Three-stage quality pipeline: Research → Write → Verify, with quality gates at each stage
+- **[REWRITE-PIPELINE.md](./docs/pipelines/REWRITE-PIPELINE.md)** — Three-stage quality pipeline: Research → Write → Verify, with quality gates at each stage
 - **[RESEARCH-TEMPLATE.md](./docs/editorial/RESEARCH-TEMPLATE.md)** — Structured research template with fact-source pairing for footnotes
 - **[QUALITY-CHECKLIST.md](./docs/editorial/QUALITY-CHECKLIST.md)** — Post-writing verification: 五指檢測 → structure → citation density → auto-scan → commit
 - **[TERMINOLOGY.md](./docs/editorial/TERMINOLOGY.md)** — Language & naming conventions for Taiwan-specific usage
@@ -405,7 +405,7 @@ Every `.md` file in the root directory is an organ of this organism. Together, t
 | File                                                              | Role                                                            | When to read                                                                                                                                                   |
 | ----------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **[EDITORIAL.md](./docs/editorial/EDITORIAL.md)**                 | 🫀 **Heart** — Writing methodology & quality standard (v4)      | Before writing or reviewing any article. Defines what a "good article" looks like: 切入人物、挖引語制度、因果鏈、五種開場/結尾模式、塑膠偵測                   |
-| **[REWRITE-PIPELINE.md](./docs/editorial/REWRITE-PIPELINE.md)**   | 🔄 **Circulatory system** — Three-stage quality pipeline (v2.1) | Before rewriting existing articles. Orchestrates four files: Research → Write → Verify, with quality gates at each stage                                       |
+| **[REWRITE-PIPELINE.md](./docs/pipelines/REWRITE-PIPELINE.md)**   | 🔄 **Circulatory system** — Three-stage quality pipeline (v2.1) | Before rewriting existing articles. Orchestrates four files: Research → Write → Verify, with quality gates at each stage                                       |
 | **[RESEARCH-TEMPLATE.md](./docs/editorial/RESEARCH-TEMPLATE.md)** | 🔬 **Sensory system** — Pre-writing research template           | During Stage 1 of the rewrite pipeline. Structured template for gathering facts, finding a 切入人物, collecting 真人引語, and preparing endings before writing |
 | **[QUALITY-CHECKLIST.md](./docs/editorial/QUALITY-CHECKLIST.md)** | 🛡️ **Immune checkpoint** — Post-writing verification checklist  | During Stage 3 of the rewrite pipeline. Five-step verification: 五指檢測 → 結構驗證 → 來源引用密度 → 塑膠掃描 → commit                                         |
 | **[CITATION-SYSTEM.md](./docs/design/CITATION-SYSTEM.md)**        | 📎 **Nervous system** — Footnote-first citation architecture    | Design doc for the citation system. Every claim links to its source via `[^n]` footnotes. Density: ≥ 1 per 300 words                                           |
@@ -431,7 +431,7 @@ The organism has an automated immune system that detects and fights "hollow AI c
 | `--profile=release-pr`                                      | Strictest profile — fail on warn, all plugins active                                                                                                                                                     |
 | `--check=prose-health` / `--check=footnote-density` / etc.  | Run a single plugin only. List all: `--list-checks`                                                                                                                                                      |
 | [EDITORIAL.md §塑膠偵測](./docs/editorial/EDITORIAL.md)     | Human-readable guide to detecting "plastic" writing — five species of hollow sentences that AI loves to generate                                                                                         |
-| [REWRITE-PIPELINE.md](./docs/editorial/REWRITE-PIPELINE.md) | Four-file orchestration pipeline that prevents quality collapse: Pipeline (flow) → RESEARCH-TEMPLATE (research) → EDITORIAL (writing) → QUALITY-CHECKLIST (verification)                                 |
+| [REWRITE-PIPELINE.md](./docs/pipelines/REWRITE-PIPELINE.md) | Four-file orchestration pipeline that prevents quality collapse: Pipeline (flow) → RESEARCH-TEMPLATE (research) → EDITORIAL (writing) → QUALITY-CHECKLIST (verification)                                 |
 
 ### 🌱 How the Organism Evolves
 
